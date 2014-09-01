@@ -1,6 +1,7 @@
 Welcome to the haskell-playground wiki!
 
-= Conditionals = 
+Conditionals
+==
 
 if <exp> then <exp> else <exp>
 
