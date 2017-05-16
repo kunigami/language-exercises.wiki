@@ -33,6 +33,12 @@ Functions in R can take default values and named arguments. For example:
     > f(b=3, a=3)
     [1] 6
 
+## Modules
+
+Require module (e.g. `dplyr`):
+
+    require(dplyr)
+
 ## Reading from file
 
     outcomeTable <- read.csv(
