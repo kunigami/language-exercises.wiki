@@ -12,3 +12,10 @@ R has the concept of blocks of code delimited by curly braces: `{}`. One importa
     }
     > c
     [1] 11
+
+## Reading from file
+
+    outcomeTable <- read.csv(
+      '/absolute/path/filename.csv',
+      colClasses = "character"
+    )
