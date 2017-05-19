@@ -1,3 +1,9 @@
+# Lists
+
+Splitting a list into the first element and the rest of the list:
+
+    let x::xs = [1; 2; 3]
+
 # Compiling
 
 Syntax:
