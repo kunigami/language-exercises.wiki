@@ -15,6 +15,10 @@ Splitting a list into the first element and the rest of the list:
 
     let x::xs = [1; 2; 3]
 
+Concatenate 2 lists:
+
+    let l = l1 @ l2
+
 # Compiling
 
 Syntax:
