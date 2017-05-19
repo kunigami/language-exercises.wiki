@@ -24,6 +24,17 @@ Concatenate 2 lists:
 
     let l = l1 @ l2
 
+# Piping function
+
+    let f a b = a + b in
+    let g a b = a * 2
+    (* Piping f -> g *)
+    let r = 1 |> f 3 |> g 2
+    (* Equivalent to *)
+    let r0 = 1 in
+    let r1 = f 3 r0 in
+    let r = g 2 r1
+
 # Compiling
 
 Syntax:
