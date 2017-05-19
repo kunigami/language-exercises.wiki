@@ -1,3 +1,12 @@
+# Functions
+
+## Lambda functions
+
+    fun x -> 2*x
+    
+    (* Example *)
+    List.map (fun x -> 2*x) ls
+
 # Lists
 
 Splitting a list into the first element and the rest of the list:
