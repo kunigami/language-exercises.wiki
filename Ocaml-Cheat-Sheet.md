@@ -9,6 +9,8 @@
 
 # Lists
 
+Standard reference: https://caml.inria.fr/pub/docs/manual-ocaml/libref/List.html
+
 Splitting a list into the first element and the rest of the list:
 
     let x::xs = [1; 2; 3]
