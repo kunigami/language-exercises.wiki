@@ -1,5 +1,10 @@
 # Functions
 
+## Named parameters
+
+    let div ~a ~b = float a /. float b;;
+    div ~b:10 ~a:2   
+
 ## Lambda functions
 
     fun x -> 2*x
