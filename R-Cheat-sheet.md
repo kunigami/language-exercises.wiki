@@ -45,3 +45,17 @@ Require module (e.g. `dplyr`):
       '/absolute/path/filename.csv',
       colClasses = "character"
     )
+
+## Data frames
+
+Simply put, data Frames are to matrices what lists are to vectors. They usually represent tables, where each column from the table may have different types. We can construct a data frame from a set of vectors. They have to have the same number of elements, but if not, R applies the repetition principle:
+
+    > x <- data.frame(c(1, 2, 3, 4), c(1, 2), 1);
+    > x
+      c.1..2..3..4. c.1..2. X3
+    1             1       1  3
+    2             2       2  3
+    3             3       1  3
+    4             4       2  3
+
+
