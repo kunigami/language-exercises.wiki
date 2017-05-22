@@ -63,6 +63,12 @@ Simply put, data Frames are to matrices what lists are to vectors. They usually 
 * `head(frame)` - Print first rows
 * `str(frame)` - Print states
 
+## Packages
+
+* Install: `install.packages('fortunes')`
+* Import: `library(fortunes)`
+
+
 ## FAQ
 
 * List built-in datasets: `data()`. They can be referred by their names. e.g. `airquality`
