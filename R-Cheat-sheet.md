@@ -58,6 +58,10 @@ Simply put, data Frames are to matrices what lists are to vectors. They usually 
     3             3       1  3
     4             4       2  3
 
+### Selecting columns 
+
+    dataframe[c('col_name_a', 'col_name_b')]
+
 ### Exploring a data frame
 
 * `head(frame)` - Print first rows
