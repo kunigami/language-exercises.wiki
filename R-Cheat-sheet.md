@@ -72,6 +72,11 @@ Simply put, data Frames are to matrices what lists are to vectors. They usually 
 * Install: `install.packages('fortunes')`
 * Import: `library(fortunes)`
 
+## dplyr
+
+Dplyr is a great way to manipulate datasets, especially for those familiar with SQL.
+
+https://www.r-bloggers.com/data-manipulation-with-dplyr/
 
 ## FAQ
 
