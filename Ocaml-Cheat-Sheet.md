@@ -1,3 +1,11 @@
+# Debugging
+
+## With printf
+    
+    let x = some_expression in
+    let () = Printf.printf "contents of x: %d\n" x
+    in x
+
 # Functions
 
 ## Named parameters
