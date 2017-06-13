@@ -76,7 +76,8 @@ Simply put, data Frames are to matrices what lists are to vectors. They usually 
 
 Dplyr is a great way to manipulate datasets, especially for those familiar with SQL.
 
-https://www.r-bloggers.com/data-manipulation-with-dplyr/
+* https://www.r-bloggers.com/data-manipulation-with-dplyr/
+* http://r4ds.had.co.nz/transform.html
 
 ## FAQ
 
