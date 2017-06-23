@@ -62,7 +62,13 @@ Creation
 Destructive assignment
 
     {
-      field1: 
+      field1 = field1VarName
+    }
+
+Short notation
+
+    {
+      field1 (* Bound to var name called field1 *)
     }
 
 # Compiling
