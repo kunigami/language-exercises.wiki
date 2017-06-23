@@ -43,6 +43,28 @@ Concatenate 2 lists:
     let r1 = f 3 r0 in
     let r = g 2 r1
 
+# Records
+
+Type
+
+    {
+      field1: string;
+      field2: 'a list;
+    }
+
+Creation
+
+    {
+      field1 = 'abc';
+      field2 = ['a']
+    }
+
+Destructive assignment
+
+    {
+      field1: 
+    }
+
 # Compiling
 
 Syntax:
