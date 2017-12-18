@@ -6,6 +6,37 @@
     let () = Printf.printf "contents of x: %d\n" x
     in x
 
+# Modules
+
+## Syntax
+
+### Modules without signature
+
+    module MyModule = struct
+      (* Definitions *)
+    end
+
+### Modules with signature
+
+    module MyModule : sig 
+      (* Signature definitions *)
+    end = struct
+      (* Definitions *)
+    end
+
+Alternatively, if the signature is defined externally:
+
+   module type MyModuleSignature = sig
+      (* Signature definitions *)
+   end
+
+I can then be used as
+
+   module type MyModule: MyModuleSignature = struct
+      (* Definitions *)
+   end
+
+
 # Functions
 
 ## Named parameters
