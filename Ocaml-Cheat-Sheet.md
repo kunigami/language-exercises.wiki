@@ -30,7 +30,7 @@ Alternatively, if the signature is defined externally:
       (* Signature definitions *)
     end
 
-I can then be used as
+It can then be used as
 
     module type MyModule: MyModuleSignature = struct
       (* Definitions *)
