@@ -26,16 +26,15 @@
 
 Alternatively, if the signature is defined externally:
 
-   module type MyModuleSignature = sig
+    module type MyModuleSignature = sig
       (* Signature definitions *)
-   end
+    end
 
 I can then be used as
 
-   module type MyModule: MyModuleSignature = struct
+    module type MyModule: MyModuleSignature = struct
       (* Definitions *)
-   end
-
+    end
 
 # Functions
 
