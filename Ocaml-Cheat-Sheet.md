@@ -101,6 +101,16 @@ Short notation
       field1 (* Bound to var name called field1 *)
     }
 
+# Exceptions
+
+Defining:
+
+    exception My_exception
+
+Throwing:
+
+    raise My_exception
+
 # Compiling
 
 Syntax:
