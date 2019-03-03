@@ -28,6 +28,19 @@ https://stackoverflow.com/questions/30154541/how-do-i-concatenate-strings?utm_me
    children: Vec<Tree>,
  }
 
+=== Methods ===
+
+ struct Rectangle {
+   length: u32,
+   width: u32,
+ }
+
+ impl Rectangle {
+  fn area(&self) -> u32 {
+    self.length * self.width
+  }
+ }
+
 == Tuple ==
 
     let tup: (i32, String) = (64, "hello")
