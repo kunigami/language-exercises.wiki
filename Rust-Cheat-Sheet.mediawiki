@@ -1,51 +1,48 @@
-### Basic types
+__TOC__
 
-#### Arrays
+= Basic types =
 
-* Fixed size
+== Arrays ==
 
-.
+Arrays are of fixed size. For variable size, see <code>Vec</code>.
 
+ // Initialize array
+ let arr: [i32; 3] = [1, 2, 3];
+ let arr: [i32; 10] = [0; 10];
 
-    // Initialize array
-    let arr: [i32; 3] = [1, 2, 3];
-    let arr: [i32; 10] = [0; 10];
+== Bool ==
 
-#### Bool
+* Type: `bool`
+* Examples: `true`, `false`
 
-type: `bool`, values: `true | false`
-
-#### String
+== String ==
 
 * Easiest way is to use the `format!` macro.
 
 https://stackoverflow.com/questions/30154541/how-do-i-concatenate-strings?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
 
-#### Struct
+== Struct ==
 
-    struct Tree {
-      guess: Vec<i32>,
-      children: Vec<Tree>,
-    }
+ struct Tree {
+   guess: Vec<i32>,
+   children: Vec<Tree>,
+ }
 
-#### Tuple
+== Tuple ==
 
     let tup: (i32, String) = (64, "hello")
     // Can be accessed in the . notation
     tup.0 // 64
     tup.1 // "hello"
 
-### Functions
+== Functions ==
 
-* Rust doesn't support default arguments
+ fn myFun(arg1: i32, arg2: i32) -> i32 {
+ }
 
-.
+Rust doesn't support default arguments
 
-    fn myFun(arg1: i32, arg2: i32) -> i32 {
-    }
-    
-    
-### Conditional
+== Conditional ==
 
     if n < 0 {
       print!("{} is negative", n);
@@ -55,15 +52,15 @@ https://stackoverflow.com/questions/30154541/how-do-i-concatenate-strings?utm_me
       print!("{} is zero", n);
     }
 
-### Loops
+== Loops ==
 
-    for i in 0..3 {
-      println!("{}", i);
-    }
-    
-### Bit operations
+ for i in 0..3 {
+   println!("{}", i);
+ }
 
-`!` is the counterpart of `~`
+== Bit operations ==
+
+`!` is the Rust version of `~`
 
 ### Data structures
 
