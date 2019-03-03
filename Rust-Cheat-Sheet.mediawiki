@@ -60,11 +60,11 @@ Rust doesn't support default arguments
 
 == Bit operations ==
 
-`!` is the Rust version of `~`
+<code>!</code> is the Rust version of <code>~</code>
 
-### Data structures
+== Data structures ==
 
-#### Vec - dynamic sized list
+=== Vec - dynamic sized list ===
 
     // Initializing
     let mut vec = Vec::new();
@@ -83,7 +83,7 @@ Rust doesn't support default arguments
       ...
     }
 
-#### String - variable length characters
+=== String - variable length characters ===
 
 	  // Empty string
 	  let mut empty_string: String = "".to_owned();
