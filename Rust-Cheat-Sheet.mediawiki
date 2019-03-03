@@ -82,7 +82,9 @@ Rust doesn't support default arguments
 === Initialize ===
 
  let mut vec = Vec::new();
- // Inserting
+
+===  Inserting ===
+
  vec.push(1);
 
 === Iterating ===
