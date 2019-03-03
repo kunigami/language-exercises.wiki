@@ -75,26 +75,30 @@ Rust doesn't support default arguments
 
 <code>!</code> is the Rust version of <code>~</code>
 
-== Data structures ==
+= Data structures =
 
-=== Vec - dynamic sized list ===
+== Vec - dynamic sized list ==
 
-    // Initializing
-    let mut vec = Vec::new();
-    // Inserting
-    vec.push(1);
-    
-    // Map over vector
-    let u = vec![1, 2, 3];
-    let v: Vec<_> = u.iter().map(f).collect();
-    
-    // Length
-    vec.len()
-    
-    // Iterating over a vector
-    for item in vec.iter() {
-      ...
-    }
+=== Initialize ===
+
+ let mut vec = Vec::new();
+ // Inserting
+ vec.push(1);
+
+=== Iterating ===
+
+ for item in vec.iter() {
+   ...
+ }
+ 
+=== Mapping ===
+
+ let u = vec![1, 2, 3];
+ let v: Vec<_> = u.iter().map(f).collect();
+
+=== Length ===
+
+ vec.len()
 
 === String - variable length characters ===
 
