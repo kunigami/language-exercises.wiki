@@ -25,9 +25,9 @@ Arrays are of fixed size. For variable size, see <code>Vec</code>.
 
 == String ==
 
-* Easiest way is to use the `format!` macro.
+=== Concatenation ===
 
-https://stackoverflow.com/questions/30154541/how-do-i-concatenate-strings?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+  let concatenated = format!("{}{}", a, b);
 
 == Struct ==
 
