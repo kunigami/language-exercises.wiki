@@ -4,11 +4,11 @@ __TOC__
 
 == Type names ==
 
-* `bool`
-* `char`
-* `i8`, `i16`, `i32`, `i64` - signed int
-* `u8`, `u16`, `u32`, `u64` - unsigned int
-* `f32`, `f64` - float point type
+* <code>bool</code>
+* <code>char</code>
+* <code>i8</code>, <code>i16</code>, <code>i32</code>, <code>i64</code> - signed int
+* <code>u8</code>, <code>u16</code>, <code>u32</code>, <code>u64</code> - unsigned int
+* <code>f32</code>, <code>f64</code> - float point type
 
 == Arrays ==
 
