@@ -2,6 +2,14 @@ __TOC__
 
 = Basic types =
 
+== Type names ==
+
+* bool
+* char
+* i8, i16, i32, i64 - signed int
+* u8, u16, u32, u64 - unsigned int
+* f32, f64 - float point type
+
 == Arrays ==
 
 Arrays are of fixed size. For variable size, see <code>Vec</code>.
