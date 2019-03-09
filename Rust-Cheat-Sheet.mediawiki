@@ -29,6 +29,12 @@ Arrays are of fixed size. For variable size, see <code>Vec</code>.
 
   let concatenated = format!("{}{}", a, b);
 
+or
+
+  let s = "hello".to_owned();
+  let t = " world".to_owned();
+  s. push_str(&t);
+
 == Struct ==
 
  struct Tree {
