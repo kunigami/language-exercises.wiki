@@ -25,6 +25,12 @@ Arrays are of fixed size. For variable size, see <code>Vec</code>.
 
 == String ==
 
+=== Types ===
+
+* <code>String</code> - string object
+* <code>&str</code> - string [https://doc.rust-lang.org/book/ch04-03-slices.html slice]
+* <code>&'static str</code> - string literal
+
 === Concatenation ===
 
   let concatenated = format!("{}{}", a, b);
