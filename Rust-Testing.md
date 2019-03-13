@@ -15,11 +15,12 @@ Basic file hierarchy under `src`:
 
 * `src/tests/my_test.rs`:
 
+. 
+
     #[test]
     fn it_works() {
       assert_eq!(2 + 2, 4);
     }
-
 
 Running the tests:
 
