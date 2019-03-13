@@ -48,6 +48,11 @@ or
    children: Vec<Tree>,
  }
 
+=== Destructuring ===
+
+  let foo = Foo { x: (1, 2), y: 3 };
+  let Foo { x: (a, b), y } = foo;
+
 === Methods ===
 
  struct Rectangle {
