@@ -5,6 +5,8 @@ Basic file hierarchy under `src`:
     |   |-- mod.rs
     `-- lib.rs
 
+NOTE: nothing goes on `main.rs`
+
 * `src/lib.rs`:
 
     mod tests;
@@ -22,6 +24,12 @@ Basic file hierarchy under `src`:
       assert_eq!(2 + 2, 4);
     }
 
-Running the tests:
+## Running
+
+Simplest:
 
     cargo test --lib
+
+Print output to stdout
+
+    cargo test --lib -- --nocapture
