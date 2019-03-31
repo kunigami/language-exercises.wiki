@@ -52,6 +52,8 @@ or
 
 == Struct ==
 
+keywords: record / object / shape
+
  struct Tree {
    guess: Vec<i32>,
    children: Vec<Tree>,
