@@ -148,6 +148,11 @@ keywords: lambda
  let u = vec![1, 2, 3];
  let v: Vec<_> = u.iter().map(f).collect();
 
+=== Filtering ===
+
+  let u = vec![1, 2, 3];
+  let v: Vec<_> = u.iter().filter(f).collect();
+
 === Length ===
 
  vec.len()
