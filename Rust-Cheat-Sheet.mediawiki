@@ -91,9 +91,19 @@ keywords: record / object / shape
 
 Rust doesn't support default arguments
 
-== Lambda / Closure == 
+== Closure == 
+
+keywords: lambda
 
   let plus_one = |x: i32| x + 1;
+
+=== Multi-line ===
+
+  let multi_line = |x: i32| {
+    let mut result: i32 = x;
+    result += 1;
+    result
+  }
 
 == Conditional ==
 
