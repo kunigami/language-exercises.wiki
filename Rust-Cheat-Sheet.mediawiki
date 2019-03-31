@@ -89,7 +89,7 @@ or
 
 Rust doesn't support default arguments
 
-== Lambda / Functions == 
+== Lambda / Closure == 
 
   let plus_one = |x: i32| x + 1;
 
