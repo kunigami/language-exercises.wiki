@@ -121,6 +121,8 @@ keywords: lambda
    println!("{}", i);
  }
 
+See also "Iterating" on different data structures.
+
 == Bit operations ==
 
 <code>!</code> is the Rust version of <code>~</code>
