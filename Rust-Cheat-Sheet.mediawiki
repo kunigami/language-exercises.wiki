@@ -188,5 +188,15 @@ In-place
         my_field: true,
       }
     }
+
+    // Read Method
+    pub fn set(&self, value: bool) {
+      self.my_field = value;
+    }
+
+    // Write Method
+    pub fn set(&mut self, value: bool) {
+      self.my_field = value;
+    }
   }
 
