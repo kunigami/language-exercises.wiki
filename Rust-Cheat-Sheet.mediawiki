@@ -43,6 +43,9 @@ Arrays are of fixed size. For variable size, see <code>Vec</code>.
     None => 1, // handle null value
   }
 
+  // Create Some
+  Some(1)
+
   // Throw if None
   my_option.unwrap()
 
