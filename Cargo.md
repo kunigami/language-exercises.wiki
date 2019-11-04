@@ -1,3 +1,9 @@
+## cargo build
+
+    cargo build
+
+## cargo init    
+
     cargo init <project name>
 
 Initializes a new project. It creates:
