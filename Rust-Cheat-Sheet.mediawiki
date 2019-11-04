@@ -177,6 +177,12 @@ In-place
   // Empty string
   let mut empty_string: String = "".to_owned();
 
+  // Other form
+  let mut hello = String::from("Hello");
+
+  // Length
+  hello.len();
+
 = Object Oriented =
 
   pub structure MyClass {
