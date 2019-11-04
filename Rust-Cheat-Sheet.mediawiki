@@ -32,6 +32,20 @@ Arrays are of fixed size. For variable size, see <code>Vec</code>.
 * Type: `bool`
 * Examples: `true`, `false`
 
+
+== Optional ==
+
+* Type: `optional<T>`
+
+  // Handle option:
+  match my_option {
+    Some(value) => value,
+    None => 1, // handle null value
+  }
+
+  // Throw if None
+  my_option.unwrap()
+
 == String ==
 
 === Types ===
