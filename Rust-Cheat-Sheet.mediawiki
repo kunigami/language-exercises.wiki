@@ -162,7 +162,14 @@ In-place
 
  vec.len()
 
-=== String - variable length characters ===
+== HashMap ==
+
+    use std::collections::HashMap;
+
+
+
+
+== String - variable length characters ==
 
 	  // Empty string
 	  let mut empty_string: String = "".to_owned();
