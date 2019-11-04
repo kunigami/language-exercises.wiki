@@ -46,6 +46,12 @@ Arrays are of fixed size. For variable size, see <code>Vec</code>.
   // Throw if None
   my_option.unwrap()
 
+  // Test if some
+  my_option.is_some()
+
+  // Test if none
+  my_option.is_none()
+
 == String ==
 
 === Types ===
