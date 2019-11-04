@@ -166,6 +166,9 @@ In-place
 
   use std::collections::HashMap;
 
+=== Create New ===
+ 
+  HashMap::new()
 
 == String - variable length characters ==
 
