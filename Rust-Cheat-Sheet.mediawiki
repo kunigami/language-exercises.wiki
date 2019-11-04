@@ -204,9 +204,17 @@ In-place
   );
 
   // Access
-  match book_reviews.get("key_a") {
+  match my_map.get("key_a") {
     Some(value) => println!("value={}", value),
     None => println!("not found")
+  }
+
+  // All values
+  for value in my_map.values() {
+  }
+
+  // All keys
+  for key in my_map.keys() {  
   }
 
 == String - variable length characters ==
