@@ -175,13 +175,18 @@ In-place
 == String - variable length characters ==
 
   // Empty string
-  let mut empty_string: String = "".to_owned();
+  let mut my_str: String = "".to_owned();
 
   // Other form
-  let mut hello = String::from("Hello");
+  let mut my_str = String::from("Hello");
 
   // Length
-  hello.len();
+  my_str.len();
+  
+  // Iterate over its characters
+  for c in my_str.chars() { 
+    // do something with c
+  }
 
 = Object Oriented =
 
