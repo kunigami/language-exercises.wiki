@@ -174,3 +174,19 @@ In-place
 
   // Empty string
   let mut empty_string: String = "".to_owned();
+
+= Object Oriented =
+
+  pub structure MyClass {
+    my_field: bool,
+  }
+
+  impl MyClass {
+    // Constructor-like
+    pub fn new() -> MyClass {
+      return MyClass {
+        my_field: true,
+      }
+    }
+  }
+
