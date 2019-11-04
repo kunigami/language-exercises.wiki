@@ -168,9 +168,23 @@ In-place
 
   use std::collections::HashMap;
 
-=== Create New ===
- 
-  HashMap::new()
+  // Type definition
+  HashMap<String, String>;
+
+  // Create New
+  my_map = HashMap::new()
+
+  // Insert
+  my_map.insert(
+    "key_a".to_string(),
+    "value_a".to_string(),
+  );
+
+  // Access
+  match book_reviews.get("key_a") {
+    Some(value) => println!("value={}", value),
+    None => println!("not found")
+  }
 
 == String - variable length characters ==
 
