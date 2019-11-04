@@ -189,6 +189,8 @@ In-place
 
 == HashMap ==
 
+Reference: https://doc.rust-lang.org/std/collections/struct.HashMap.html
+
   use std::collections::HashMap;
 
   // Type definition
